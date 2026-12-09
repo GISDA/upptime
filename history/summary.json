@@ -12,9 +12,9 @@
     "uptimeYear": "98.57%",
     "time": 2446,
     "timeDay": 2278,
-    "timeWeek": 2115,
-    "timeMonth": 2095,
-    "timeYear": 2491,
+    "timeWeek": 2116,
+    "timeMonth": 2098,
+    "timeYear": 2493,
     "dailyMinutesDown": {
       "2025-12-12": 19,
       "2026-01-05": 19,
@@ -42,16 +42,16 @@
     "url": "https://gis.ambientebogota.gov.co/geonetwork/",
     "icon": "https://icons.duckduckgo.com/ip3/gis.ambientebogota.gov.co.ico",
     "slug": "servidor-vga-linux-geonetwork",
-    "status": "up",
+    "status": "down",
     "uptime": "93.33%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "91.36%",
-    "time": 1503,
-    "timeDay": 720,
-    "timeWeek": 655,
-    "timeMonth": 808,
+    "time": 1502,
+    "timeDay": 515,
+    "timeWeek": 617,
+    "timeMonth": 798,
     "timeYear": 1924,
     "dailyMinutesDown": {
       "2026-02-15": 58,
@@ -96,7 +96,8 @@
       "2026-07-24": 1427,
       "2026-07-29": 127,
       "2026-08-03": 1188,
-      "2026-08-02": 438
+      "2026-08-02": 438,
+      "2026-12-09": 0
     }
   },
   {
@@ -104,15 +105,15 @@
     "url": "https://gis.ambientebogota.gov.co/pygeoapi/",
     "icon": "https://icons.duckduckgo.com/ip3/gis.ambientebogota.gov.co.ico",
     "slug": "servidor-vga-linux-pygeoapi",
-    "status": "up",
+    "status": "down",
     "uptime": "99.31%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.59%",
     "uptimeYear": "98.80%",
-    "time": 199,
-    "timeDay": 287,
-    "timeWeek": 281,
+    "time": 200,
+    "timeDay": 281,
+    "timeWeek": 280,
     "timeMonth": 302,
     "timeYear": 236,
     "dailyMinutesDown": {
@@ -126,7 +127,8 @@
       "2026-08-02": 437,
       "2026-09-11": 113,
       "2026-11-13": 161,
-      "2026-11-12": 458
+      "2026-11-12": 458,
+      "2026-12-09": 0
     }
   }
 ]
