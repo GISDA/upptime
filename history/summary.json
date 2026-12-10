@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.57%",
     "time": 2445,
-    "timeDay": 2030,
-    "timeWeek": 2105,
-    "timeMonth": 2095,
-    "timeYear": 2491,
+    "timeDay": 0,
+    "timeWeek": 2075,
+    "timeMonth": 2094,
+    "timeYear": 2492,
     "dailyMinutesDown": {
       "2025-12-12": 19,
       "2026-01-05": 19,
@@ -42,16 +42,16 @@
     "url": "https://gis.ambientebogota.gov.co/geonetwork/",
     "icon": "https://icons.duckduckgo.com/ip3/gis.ambientebogota.gov.co.ico",
     "slug": "servidor-vga-linux-geonetwork",
-    "status": "down",
-    "uptime": "93.30%",
-    "uptimeDay": "76.56%",
-    "uptimeWeek": "96.65%",
-    "uptimeMonth": "99.23%",
-    "uptimeYear": "91.29%",
+    "status": "up",
+    "uptime": "93.18%",
+    "uptimeDay": "0.02%",
+    "uptimeWeek": "83.99%",
+    "uptimeMonth": "96.32%",
+    "uptimeYear": "91.05%",
     "time": 1502,
-    "timeDay": 315,
-    "timeWeek": 584,
-    "timeMonth": 783,
+    "timeDay": 677,
+    "timeWeek": 588,
+    "timeMonth": 776,
     "timeYear": 1919,
     "dailyMinutesDown": {
       "2026-02-15": 58,
@@ -97,7 +97,8 @@
       "2026-07-29": 127,
       "2026-08-03": 1188,
       "2026-08-02": 438,
-      "2026-12-09": 338
+      "2026-12-10": 477,
+      "2026-12-09": 1137
     }
   },
   {
@@ -105,16 +106,16 @@
     "url": "https://gis.ambientebogota.gov.co/pygeoapi/",
     "icon": "https://icons.duckduckgo.com/ip3/gis.ambientebogota.gov.co.ico",
     "slug": "servidor-vga-linux-pygeoapi",
-    "status": "down",
-    "uptime": "99.28%",
-    "uptimeDay": "76.57%",
-    "uptimeWeek": "96.65%",
-    "uptimeMonth": "97.82%",
-    "uptimeYear": "98.74%",
+    "status": "up",
+    "uptime": "99.15%",
+    "uptimeDay": "0.01%",
+    "uptimeWeek": "83.99%",
+    "uptimeMonth": "94.90%",
+    "uptimeYear": "98.49%",
     "time": 200,
-    "timeDay": 262,
-    "timeWeek": 277,
-    "timeMonth": 301,
+    "timeDay": 326,
+    "timeWeek": 284,
+    "timeMonth": 302,
     "timeYear": 236,
     "dailyMinutesDown": {
       "2026-02-15": 57,
@@ -128,7 +129,8 @@
       "2026-09-11": 113,
       "2026-11-13": 161,
       "2026-11-12": 458,
-      "2026-12-09": 337
+      "2026-12-10": 477,
+      "2026-12-09": 1136
     }
   }
 ]
