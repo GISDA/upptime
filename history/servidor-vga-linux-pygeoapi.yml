@@ -1,7 +1,7 @@
 url: https://gis.ambientebogota.gov.co/pygeoapi/
-status: down
-code: 503
-responseTime: 249
-lastUpdated: 2026-12-09T07:29:54.538Z
+status: up
+code: 200
+responseTime: 326
+lastUpdated: 2026-12-10T07:57:27.236Z
 startTime: 2025-01-17T19:35:44.985Z
 generator: Upptime <https://github.com/upptime/upptime>
